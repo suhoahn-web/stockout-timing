@@ -59,7 +59,7 @@ def fig1():
                transform=ax[0].transAxes, fontsize=8, color=INK, va="top")
     m, y, k = float(u.lvl), float(u.sales), 3.0
     sc = m / k; pr = gamma.sf(y, k, scale=sc); Ey = (m * gamma.sf(y, k + 1, scale=sc)) / pr
-    ax[1].text(0.25, 0.97, f"sales {y:.1f} (lower bound), 28-day level {m:.1f}\nimputed E[D | D > sales] = {Ey:.1f}",
+    ax[1].text(0.25, 0.97, f"sales {y:.1f} (lower bound)\n28-day level {m:.1f}\nimputed E[D | D > sales] = {Ey:.1f}",
                transform=ax[1].transAxes, fontsize=8, color=INK, va="top")
     top = max(ax[0].get_ylim()[1], ax[1].get_ylim()[1]) * 1.45
     for a in ax: a.set_ylim(0, top)
