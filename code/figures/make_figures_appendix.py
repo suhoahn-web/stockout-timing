@@ -39,7 +39,7 @@ def figA1():
         ax_.set_title(["(a) Realised cost", "(b) Self-generated opening stockouts"][k], loc="left", fontsize=9)
     h, l = ax[0].get_legend_handles_labels()
     fig.legend(h, l, loc="lower center", ncol=6, bbox_to_anchor=(0.5, -0.06), fontsize=8)
-    ax[1].text(0.98, 0.97, "solid: seed 0, dashed: seed 1", transform=ax[1].transAxes, ha="right", va="top", fontsize=7.5, color=INK2)
+    ax[1].text(0.02, 0.97, "solid: seed 0, dashed: seed 1", transform=ax[1].transAxes, ha="left", va="top", fontsize=7.5, color=INK2)
     fig.tight_layout(rect=(0, 0.06, 1, 1)); save(fig, "figA1_closed_loop_tkf")
     return g
 

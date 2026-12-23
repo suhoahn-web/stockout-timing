@@ -33,7 +33,7 @@ All paths are relative to one root folder, the folder that holds this README. Ru
 - The GPU shell scripts use `$WORK` (default `$HOME/chronos_work`) as their working folder and `$CONDA_ROOT` (default `$HOME/miniconda3`) for the TimesFM and Moirai environments. `gpu/real7/fm_zs.py` reads the TimesFM-2.5 and Moirai-2 checkpoints from `$TSFM_CKPT` (default `checkpoints/`).
 - Copy `gpu/chronos_ft2.py` into the GPU working folder next to the scripts of `gpu/real7/` and `gpu/tau/`.
 
-Only the paths were changed when the package was prepared, with one later exception: the annotation in Fig. 1(b) was split over three lines so that it stays inside the panel, and the figure in the paper was redrawn from this script. The four figures drawn with the path-independent version are pixel-identical to those in the paper.
+Only the paths were changed when the package was prepared, with two later exceptions: the annotation in Fig. 1(b) was split over three lines so that it stays inside the panel, and the annotation in Fig. S1(b) was moved to the upper left corner so that it does not cover a data point. Both figures were redrawn from these scripts for the paper and its Online Supplement. The four figures drawn with the path-independent version are pixel-identical to those in the paper.
 
 ## 3. Environment
 
