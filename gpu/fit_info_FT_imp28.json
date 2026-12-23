@@ -1,0 +1,1 @@
+{"name": "FT_imp28", "ft_lvl": "lvl28", "ft_dist": "nb", "steps": 2000, "lr": 0.0001, "batch_size": 256, "ctx": 256, "sec": 3030.4, "draws": 86000, "misses": 0}

@@ -1,0 +1,9 @@
+# Versions used for the 2026-12-11 reruns (Python 3.13.18). Original-run versions: to be confirmed.
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+lightgbm==4.7.0
+statsmodels==0.15.0
+pyarrow==26.0.1
+numba==0.68.1
+matplotlib==3.11.2
