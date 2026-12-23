@@ -5,7 +5,7 @@ _ROOT = _os.environ.get("REPRO_ROOT", _os.path.dirname(_os.path.dirname(_os.path
 import os, sys, subprocess
 code = r'''
 import os, sys
-PAN = sys.argv[1]
+PAN, _ROOT = sys.argv[1], sys.argv[2]
 if PAN == "calib": os.environ["STOCK_MIN"] = "0.5"; os.environ["STOCK_ABS"] = "0.5"
 sys.path.insert(0, _ROOT + "/code/frn")
 import numpy as np, pandas as pd, frn_pilot as fp
@@ -19,4 +19,4 @@ print(PAN, dict(U=U.mean().round(4), median_ratio=np.nanmedian(ratio[U]).round(3
      zero_sales=(df.sales.values[U] <= 0).mean().round(3), prev_day_stockout=prev[U].mean().round(3), sales_over_demand=(df.sales.values[U].sum() / df.demand.values[U].sum()).round(3)))
 '''
 for p in ["calib", "nb"]:
-    subprocess.run([sys.executable, "-c", code, p], check=True)
+    subprocess.run([sys.executable, "-c", code, p, _ROOT], check=True)

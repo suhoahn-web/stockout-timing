@@ -81,7 +81,7 @@ def fit_predict(X_tr, y_tr, X_te, tau, cens=None, custom=False):
     yn = y_tr / s_tr
     init = np.quantile(yn, tau)
     # Defaults are the values used in the paper; HP_* environment variables only serve the sensitivity check
-    # of Online Supplement Table A11. The censored-loss branch (M4, U3) keeps its own rate and rounds.
+    # of Online Supplement Table A9. The censored-loss branch (M4, U3) keeps its own rate and rounds.
     p = dict(learning_rate=float(os.environ.get("HP_LR", "0.05")), num_leaves=int(os.environ.get("HP_NL", "63")),
              min_data_in_leaf=int(os.environ.get("HP_MD", "200")), feature_fraction=0.8,
              bagging_fraction=0.7, bagging_freq=1, verbose=-1, num_threads=4, seed=0)

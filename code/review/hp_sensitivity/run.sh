@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Sensitivity of the LightGBM results to the hyper-parameters (Online Supplement, Table A11).
+# Sensitivity of the LightGBM results to the hyper-parameters (Online Supplement, Table A9).
 # Run from the package root. Each line changes one setting; everything else is as in the main run.
-# The first line repeats the main setting and reproduces the corresponding cells of Table 2 (calibrated panel, seed 0).
+# The first line repeats the main setting and reproduces the corresponding cells of Table 3 (calibrated panel, seed 0; only the imputation draws of U2 are renewed).
 set -euo pipefail
 export PANEL=calib METHODS=ORA,M1,U0,U2 TAUS=0.9
 OUT=results/hp_sensitivity; mkdir -p "$OUT"

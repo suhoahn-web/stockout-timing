@@ -22,6 +22,7 @@ def gate_shares(panel, seed):
         return pd.read_csv(cache, index_col=0)
     code = f"""
 import os, sys
+_ROOT = {_ROOT!r}
 if '{panel}' == 'calib': os.environ['STOCK_MIN'] = '0.5'; os.environ['STOCK_ABS'] = '0.5'
 sys.path.insert(0, _ROOT + '/code/frn')
 import numpy as np, pandas as pd, frn_pilot as fp

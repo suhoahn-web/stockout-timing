@@ -32,7 +32,7 @@ TAUS = [float(x) for x in os.environ.get("TAUS", "0.5,0.6,0.7,0.8,0.9,0.95,0.99"
 METHODS = os.environ.get("METHODS", "TKF,ORA,M1,M4,U0,U1,U2,U2em,U3").split(",")
 SUB = os.environ.get("FRN_SUB", _ROOT + "/data/frn_sub.parquet")
 # LightGBM hyper-parameters. The defaults are the values used for every result in the paper; the environment
-# variables exist only for the sensitivity check of Online Supplement Table A11 (code/review/hp_sensitivity/run.sh).
+# variables exist only for the sensitivity check of Online Supplement Table A9 (code/review/hp_sensitivity/run.sh).
 HP_LR = float(os.environ.get("HP_LR", "0.05")); HP_NL = int(os.environ.get("HP_NL", "63"))
 HP_MD = int(os.environ.get("HP_MD", "200")); HP_NR = int(os.environ.get("HP_NR", "400"))
 t0 = time.time()
